@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" fill="none">
+  <rect width="920" height="360" rx="16" fill="#0F172A"/>
+  <text x="32" y="40" fill="#F8FAFC" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">IT Helpdesk Ticket Assistant — Request &amp; Telemetry Flow</text>
+  <text x="32" y="62" fill="#94A3B8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Structured JSON validation, retry/backoff, SSE streaming, and MySQL cost logging</text>
+
+  <rect x="32" y="96" width="150" height="90" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="107" y="130" text-anchor="middle" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="13" font-weight="600">Client / UI</text>
+  <text x="107" y="150" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">POST /api/tickets</text>
+  <text x="107" y="166" text-anchor="middle" fill="#818CF8" font-family="Inter, sans-serif" font-size="11">POST .../reply/stream</text>
+
+  <path d="M182 141 H224" stroke="#6366F1" stroke-width="2"/>
+  <polygon points="224,136 234,141 224,146" fill="#6366F1"/>
+
+  <rect x="234" y="96" width="170" height="90" rx="10" fill="#1E293B" stroke="#4F46E5"/>
+  <text x="319" y="128" text-anchor="middle" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="13" font-weight="600">PromptSanitizer</text>
+  <text x="319" y="148" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">XML tag isolation</text>
+  <text x="319" y="164" text-anchor="middle" fill="#FBBF24" font-family="Inter, sans-serif" font-size="11">Injection flagging</text>
+
+  <path d="M404 141 H446" stroke="#6366F1" stroke-width="2"/>
+  <polygon points="446,136 456,141 446,146" fill="#6366F1"/>
+
+  <rect x="456" y="96" width="190" height="90" rx="10" fill="#1E293B" stroke="#0EA5E9"/>
+  <text x="551" y="128" text-anchor="middle" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="13" font-weight="600">AnthropicClient</text>
+  <text x="551" y="148" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">Timeouts + Exp. Backoff</text>
+  <text x="551" y="164" text-anchor="middle" fill="#38BDF8" font-family="Inter, sans-serif" font-size="11">429 Retry-After + SSE</text>
+
+  <path d="M646 141 H688" stroke="#0EA5E9" stroke-width="2"/>
+  <polygon points="688,136 698,141 688,146" fill="#0EA5E9"/>
+
+  <rect x="698" y="96" width="190" height="90" rx="10" fill="#1E293B" stroke="#10B981"/>
+  <text x="793" y="128" text-anchor="middle" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="13" font-weight="600">TriageValidator</text>
+  <text x="793" y="148" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">Strict JSON schema gate</text>
+  <text x="793" y="164" text-anchor="middle" fill="#34D399" font-family="Inter, sans-serif" font-size="11">Rejects invalid enums</text>
+
+  <path d="M793 186 V232" stroke="#10B981" stroke-width="2"/>
+  <polygon points="788,232 793,242 798,232" fill="#10B981"/>
+
+  <rect x="234" y="242" width="300" height="84" rx="10" fill="#1E293B" stroke="#F59E0B"/>
+  <text x="384" y="272" text-anchor="middle" fill="#FDE68A" font-family="Inter, sans-serif" font-size="13" font-weight="600">MySQL: llm_usage_logs</text>
+  <text x="384" y="292" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">input_tokens, output_tokens, estimated_cost_usd</text>
+  <text x="384" y="308" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">latency_ms, attempt_count, status (always logged)</text>
+
+  <rect x="588" y="242" width="300" height="84" rx="10" fill="#1E293B" stroke="#10B981"/>
+  <text x="738" y="272" text-anchor="middle" fill="#6EE7B7" font-family="Inter, sans-serif" font-size="13" font-weight="600">MySQL: tickets</text>
+  <text x="738" y="292" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">category, priority, confidence, suggested_reply</text>
+  <text x="738" y="308" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11">Persisted only after validation succeeds</text>
+</svg>
